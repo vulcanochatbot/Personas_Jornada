@@ -10,8 +10,6 @@ Mostramos quem participa da contratação na construção civil (trabalhador, en
 * ### AS-IS: vive de indicações; guarda fotos no celular; dificuldade com leitura/escrita e formulários; perde oportunidades fora da própria rede. 
  
 * ### TO-BE (problema-resposta desejada, sem solução técnica específica): ter um cadastro simples e curto, enviar voz/foto como prova de trabalho, informar região/diária/disponibilidade e receber convites compatíveis sem depender de conhecer alguém. 
-
----
  
 ## Persona B — Encarregado/RH 
  
@@ -19,15 +17,11 @@ Mostramos quem participa da contratação na construção civil (trabalhador, en
  
 * ### TO-BE: receber informação padronizada (dados mínimos), poder filtrar por proximidade/experiência/certificação, confirmar horário e registrar o resultado para futuras recontratações.
 
----
-
 ## Persona C — Pequeno empreiteiro 
 
 * ### AS-IS: monta equipe “na correria”; mistura contatos antigos com novos sem histórico; risco de atraso.
 
 * ### TO-BE: acesso rápido a perfis comparáveis, lista curta por raio e disponibilidade, e registro do que funcionou para repetir. 
-
----
 
 ## Jornada resumida:
 
